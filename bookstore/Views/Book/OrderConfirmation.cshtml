@@ -1,0 +1,58 @@
+﻿@{
+    ViewData["Title"] = "Order Confirmation";
+}
+
+<div style="max-width:600px; margin:40px auto; padding:30px;
+            background:#f9f5ff; border-radius:10px;
+            box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+            font-family:Segoe UI;">
+
+    <h2 style="text-align:center; color:#4B2E83; font-size:32px; margin-bottom:20px;">
+        ✅ Order Confirmed!
+    </h2>
+
+    <p style="font-size:18px; color:#333;">
+        <strong style="color:#4B2E83;">Customer Name:</strong> @ViewBag.Customer
+    </p>
+
+    <p style="font-size:18px; color:#333;">
+        <strong style="color:#4B2E83;">Book Title:</strong> @ViewBag.Book
+    </p>
+
+    <p style="font-size:18px; color:#333;">
+        <strong style="color:#4B2E83;">Quantity:</strong> @ViewBag.Qty
+    </p>
+
+    <p style="font-size:18px; color:#333;">
+        <strong style="color:#4B2E83;">Unit Price:</strong> R @ViewBag.Unit
+    </p>
+
+    <p style="font-size:20px; color:#4B2E83; margin-top:15px;">
+        <strong>Total Price:</strong> R @ViewBag.Total
+    </p>
+
+    <div style="text-align:center; margin-top:35px;">
+        <a href="/Book/OrderForm"
+           style="background:#4B2E83; color:white; padding:12px 25px;
+       </a>
+
+<div style="text-align:center; margin-top:35px;">
+
+    <a href="/Book/ViewOrders"
+       style="background:#4B2E83; color:white; padding:12px 25px;
+              border-radius:8px; text-decoration:none; font-size:18px; margin-right:10px;">
+        📄 View My Orders
+    </a>
+
+    <a href="/Book/OrderForm"
+       style="background:#4B2E83; color:white; padding:12px 25px;
+              border-radius:8px; text-decoration:none; font-size:18px;">
+        ➕ Place Another Order
+    </a>
+
+</div>
+
+
+
+
+
